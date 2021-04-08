@@ -1,4 +1,4 @@
-# Boost HTML Editor
+# New updates
 Edit HTML and create websites. <b>Now with CSS library</b>
 <br>
 ### <a href="https://lb123658.github.io/Boost-HTML-Editor/about">Get Started</a><br>
